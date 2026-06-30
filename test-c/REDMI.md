@@ -38,7 +38,21 @@ CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 
 14.docker rmi myprogram => myprogram holo file name and ei commad tar mardome image delete kora hoi 
 
-15
+16.docker rmi -f id/filename => 14 number er ta kaj na korle eta divo
+
+16.rmi diye jodi docker delete my images na hoi tahole "docker rm d821b0b07296"  eta divo  then  "docker rmi hello-world:latest"
+
+17.docker run hello-world => create a docker image jodi image take tahole 
+
+
+Ubuntu(optional) system ta kivabe kaj kore seta dekbo comput cammad er mardome
+----------------------------------------------------------------------
+1.docker run -it ubuntu=> 
+
+
+Redis install and eta kivabe kaj kore seta dekbo pc command er mardome
+----------------------------------------------------------------------
+
 
 
 
